@@ -21,7 +21,14 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description | Link |
 |---|---|---|
+| Implement BM25 Ranking Score | Implement BM25 document ranking with term frequency saturation, inverse document frequency, and length normalization. | https://www.tensortonic.com/problems/bm25 |
 | Implement Sigmoid in NumPy | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. | https://www.tensortonic.com/problems/sigmoid-numpy |
+| Auxiliary-Loss-Free Balancing with a Bias |  | https://www.tensortonic.com/projects/mixture-of-experts/moe-bias-balancing |
+| Expert Capacity and Dropped Tokens |  | https://www.tensortonic.com/projects/mixture-of-experts/moe-capacity-dispatch |
+| Dispatch Tokens to Experts and Combine |  | https://www.tensortonic.com/projects/mixture-of-experts/moe-dispatch-combine |
+| Total versus Active Parameters |  | https://www.tensortonic.com/projects/mixture-of-experts/moe-parameter-count |
+| Load-Balancing Loss and Router z-loss |  | https://www.tensortonic.com/projects/mixture-of-experts/moe-router-losses |
+| Top-k Routing with Renormalized Gates |  | https://www.tensortonic.com/projects/mixture-of-experts/moe-top-k-gating |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/josselin_robert78)
 <!-- tensortonic:end -->
