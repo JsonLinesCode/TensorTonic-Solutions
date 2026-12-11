@@ -23,7 +23,7 @@ def bm25_score(query_tokens: list[str], docs: list[list[str]], k1: float = 1.2, 
         doc_counter = counters[doc_i]
         for t in query_tokens:
             df= df_counter[t]
-            idf = np.log(((N-df+0.5)/(df+0.5))+1)
+            idf = math.log(((N-df+0.5)/(df+0.5))+1)
             score+=idf*((doc_counter[t]*(k1+1))/(doc_counter[t]+k1*(1-b+b*D/avgdl)))
         scores[doc_i]=score
     print(scores)
