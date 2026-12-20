@@ -4,29 +4,16 @@ def auc_roc(y_true: list, y_scores: list) -> tuple:
     """
     Returns false-positive rates, true-positive rates, and AUC.
     """
-    auc = 0
+    y_true = np.array(y_true)
     y_scores = np.array(y_scores)
-    sorted_y_scores_indices = np.argsort(-y_scores, kind="stable")
-    tpr = [0]
-    fpr = [0]
-    tp = 0
-    fp = 0
-    P = np.sum(y_true[:len(y_scores)])
-    F = len(y_true[:len(y_scores)]) - P
-    C=0
-    for i in range(len(sorted_y_scores_indices)):
-        cur_index = sorted_y_scores_indices[i]
+    order  = np.argsort(-y_scores, kind="stable" )
+    group_stops = np.append(np.flatnonzero(np.diff(y_scores[order]) != 0 ), len(y_scores)-1)
+    true_positives = np.cumsum(y_true[order] == 1)
+    false_positives = np.cumsum(y_true[order] == 0)
+    tpr = np.concatenate(([0], true_positives[group_stops] / true_positives[-1]))
+    fpr = np.concatenate(([0],  false_positives[group_stops] / false_positives[-1]))
+    auc = np.sum(np.diff(fpr)* (tpr[1:]+tpr[:-1])/2)
+    return [fpr, tpr, auc]
     
-            
-        if(y_true[cur_index]):
-            tp += 1/P
-        else:
-            fp += 1/F
-        
-        if(i+1==len(sorted_y_scores_indices)  or y_scores[cur_index] != y_scores[sorted_y_scores_indices[i+1]]):
-            auc+=(fp-fpr[-1])*(tp+tpr[-1])/2
-            tpr.append(tp)
-            fpr.append(fp)
-        
-    return  [fpr, tpr, auc]
-
+    
+    
