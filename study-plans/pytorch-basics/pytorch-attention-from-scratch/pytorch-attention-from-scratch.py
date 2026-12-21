@@ -1,0 +1,10 @@
+import torch
+
+def scaled_dot_product_attention(Q: torch.Tensor, K: torch.Tensor, V: torch.Tensor) -> torch.Tensor:
+    """
+    Returns a float32 attention tensor of shape (batch, seq_q, d_v).
+    """
+    dk=K.shape[-1]
+    S= Q@torch.transpose(K,-2,-1)
+    O = torch.softmax(S/dk**(1/2), dim=-1)@V
+    return O
