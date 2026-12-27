@@ -51,6 +51,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Total versus Active Parameters |  | https://www.tensortonic.com/projects/mixture-of-experts/moe-parameter-count |
 | Load-Balancing Loss and Router z-loss |  | https://www.tensortonic.com/projects/mixture-of-experts/moe-router-losses |
 | Top-k Routing with Renormalized Gates |  | https://www.tensortonic.com/projects/mixture-of-experts/moe-top-k-gating |
+| Patch Embedding | Implement Vision Transformer patch embeddings by splitting images into fixed patches and linearly projecting each patch. | https://www.tensortonic.com/research/vit/vit-patch-embedding |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/josselin_robert78)
 <!-- tensortonic:end -->
