@@ -51,6 +51,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Total versus Active Parameters |  | https://www.tensortonic.com/projects/mixture-of-experts/moe-parameter-count |
 | Load-Balancing Loss and Router z-loss |  | https://www.tensortonic.com/projects/mixture-of-experts/moe-router-losses |
 | Top-k Routing with Renormalized Gates |  | https://www.tensortonic.com/projects/mixture-of-experts/moe-top-k-gating |
+| Class Token [CLS] | Prepend a learned classification token to each Vision Transformer patch sequence for image-level prediction. | https://www.tensortonic.com/research/vit/vit-class-token |
 | Patch Embedding | Implement Vision Transformer patch embeddings by splitting images into fixed patches and linearly projecting each patch. | https://www.tensortonic.com/research/vit/vit-patch-embedding |
 | Position Embedding | Add learned positional embeddings to Vision Transformer patch-token sequences while preserving batch dimensions. | https://www.tensortonic.com/research/vit/vit-position-embedding |
 
